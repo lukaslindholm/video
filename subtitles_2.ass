@@ -1,0 +1,140 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,TikTok Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,70,70,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.46,0:00:03.86,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Nu är det faktiskt under en
+Dialogue: 0,0:00:03.88,0:00:06.32,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}vecka kvar av mitt utbyte.
+Dialogue: 0,0:00:06.48,0:00:09.10,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Det känns ganska overkligt.
+Dialogue: 0,0:00:10.22,0:00:11.86,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Men jag tyckte det var ett
+Dialogue: 0,0:00:11.88,0:00:14.06,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}bra tillfälle att göra en liten
+Dialogue: 0,0:00:14.08,0:00:18.02,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}reflektion angående det här
+Dialogue: 0,0:00:18.04,0:00:20.06,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}dokumenterande till TikTok som
+Dialogue: 0,0:00:20.08,0:00:22.46,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}jag valde att göra just före
+Dialogue: 0,0:00:23.08,0:00:24.10,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}jag for på utbyte.
+Dialogue: 0,0:00:24.88,0:00:26.18,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Och jag tycker det känns som
+Dialogue: 0,0:00:26.20,0:00:28.92,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}det har blivit väldigt lyckat för
+Dialogue: 0,0:00:28.94,0:00:29.36,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}mig.
+Dialogue: 0,0:00:29.80,0:00:31.52,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Det känns som om jag kommer
+Dialogue: 0,0:00:31.54,0:00:33.72,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}att ha många bra
+Dialogue: 0,0:00:34.96,0:00:37.78,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}videon och stunder att titta
+Dialogue: 0,0:00:37.80,0:00:41.22,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}tillbaka på sen minnen från det
+Dialogue: 0,0:00:41.24,0:00:41.82,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}här utbyte.
+Dialogue: 0,0:00:41.88,0:00:43.92,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Tack vare att jag har satt
+Dialogue: 0,0:00:43.94,0:00:46.58,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}den här efforten på att då
+Dialogue: 0,0:00:46.60,0:00:49.12,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}och då försöka filma och
+Dialogue: 0,0:00:49.14,0:00:51.76,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}fotografera mer än vad jag i
+Dialogue: 0,0:00:51.78,0:00:53.52,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}alla fall gjorde.
+Dialogue: 0,0:00:53.54,0:00:56.36,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Så där annars i mitt liv.
+Dialogue: 0,0:00:57.48,0:00:58.18,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Så jag tror det har varit
+Dialogue: 0,0:00:58.20,0:01:00.36,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}ett bra beslut och dessutom så
+Dialogue: 0,0:01:00.38,0:01:02.68,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}har jag också fått höra på
+Dialogue: 0,0:01:02.70,0:01:05.90,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}flera håll att det finns sådana
+Dialogue: 0,0:01:05.92,0:01:09.44,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}som har tittat på min content
+Dialogue: 0,0:01:09.46,0:01:11.82,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}och uppskattat det och det är
+Dialogue: 0,0:01:11.84,0:01:14.52,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}jättekiva att höra och att det
+Dialogue: 0,0:01:14.54,0:01:18.04,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}också den vägen har gett något
+Dialogue: 0,0:01:18.06,0:01:20.76,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}mervärde och inte bara för
+Dialogue: 0,0:01:20.78,0:01:23.88,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}mitt eget personliga syfte.
+Dialogue: 0,0:01:25.58,0:01:27.08,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Det har varit alltså kiva att
+Dialogue: 0,0:01:27.10,0:01:29.70,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}höra och tack till alla som
+Dialogue: 0,0:01:29.72,0:01:32.14,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}har följt med och tittat och
+Dialogue: 0,0:01:32.16,0:01:34.04,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}tyckte att det har varit
+Dialogue: 0,0:01:34.06,0:01:35.14,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}intressant.
+Dialogue: 0,0:01:36.82,0:01:37.62,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Och ja,
+Dialogue: 0,0:01:38.84,0:01:40.88,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}jag kan också konstatera nu när
+Dialogue: 0,0:01:40.90,0:01:44.54,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}det här snart är gjort att
+Dialogue: 0,0:01:44.56,0:01:45.98,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}det har varit ett mycket bra
+Dialogue: 0,0:01:46.00,0:01:49.78,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}beslut att göra ett utbyte över
+Dialogue: 0,0:01:49.80,0:01:51.66,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}huvud taget och det är någonting
+Dialogue: 0,0:01:51.68,0:01:56.50,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}som jag absolut helhjärtat kan
+Dialogue: 0,0:01:56.52,0:01:58.74,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}rekommendera till alla som bara
+Dialogue: 0,0:01:58.76,0:02:02.24,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}har den möjligheten och lite inne
+Dialogue: 0,0:02:02.26,0:02:04.77,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}på möjligheter så vill jag också
+Dialogue: 0,0:02:04.79,0:02:09.39,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}ta tillfälle att tacka de som
+Dialogue: 0,0:02:09.41,0:02:09.73,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}har
+Dialogue: 0,0:02:11.14,0:02:14.96,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}främst möjliggjort det här själva
+Dialogue: 0,0:02:14.98,0:02:18.46,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}utbyte i form av i första
+Dialogue: 0,0:02:18.48,0:02:21.82,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}hand kanske finansiellt stöd.
+Dialogue: 0,0:02:22.36,0:02:26.10,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Där har vi Tekniska Föreningen i
+Dialogue: 0,0:02:26.12,0:02:27.16,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Finland (Tfif),
+Dialogue: 0,0:02:27.98,0:02:29.28,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Svenska Kulturfonden,
+Dialogue: 0,0:02:29.64,0:02:32.30,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Teknologföreningen och såklart
+Dialogue: 0,0:02:32.32,0:02:33.96,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}sist men inte minst själva
+Dialogue: 0,0:02:33.98,0:02:35.18,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}universiteten,
+Dialogue: 0,0:02:36.34,0:02:37.62,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}alltså KAIST och Aalto.
+Dialogue: 0,0:02:38.92,0:02:43.78,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Så stort tack till alla de
+Dialogue: 0,0:02:43.80,0:02:46.32,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}organisationerna, institutionerna
+Dialogue: 0,0:02:47.00,0:02:51.54,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}för finansiellt stöd och för all
+Dialogue: 0,0:02:51.56,0:02:52.58,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}koordinering.
+Dialogue: 0,0:02:53.12,0:02:54.42,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Utan det så skulle det här
+Dialogue: 0,0:02:54.44,0:02:55.42,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}inte ha blivit till någonting.
+Dialogue: 0,0:02:56.64,0:02:58.38,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Och där är också bra tips
+Dialogue: 0,0:02:58.40,0:03:00.32,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}att om det nu är någon
+Dialogue: 0,0:03:00.34,0:03:03.60,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}som är i likadant läge som
+Dialogue: 0,0:03:03.62,0:03:05.98,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}jag kanske någon Aaltostuderande
+Dialogue: 0,0:03:06.00,0:03:07.58,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}eller finlandssvensk som funderar
+Dialogue: 0,0:03:07.60,0:03:09.56,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}att vara på utbyte så
+Dialogue: 0,0:03:09.58,0:03:11.84,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}rekommenderar jag stort och
+Dialogue: 0,0:03:11.86,0:03:14.30,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}om du råkar höra till Tekniska
+Dialogue: 0,0:03:14.32,0:03:16.00,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Föreningen i Finland så kan man
+Dialogue: 0,0:03:16.02,0:03:18.80,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}söka stipendier via det och också
+Dialogue: 0,0:03:18.82,0:03:20.82,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}via Svenska Kulturfonden.
+Dialogue: 0,0:03:22.16,0:03:24.36,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Det här kommer jag nu högst
+Dialogue: 0,0:03:24.38,0:03:26.28,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}troligen att vara en av de
+Dialogue: 0,0:03:26.30,0:03:27.16,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}sista videorna
+Dialogue: 0,0:03:27.74,0:03:29.12,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}som jag gör medan jag ännu
+Dialogue: 0,0:03:29.14,0:03:30.24,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}är här i Korea.
+Dialogue: 0,0:03:31.58,0:03:33.30,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Det blir liksom end of an
+Dialogue: 0,0:03:33.32,0:03:35.16,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}era i livet på det sättet.
+Dialogue: 0,0:03:35.82,0:03:37.02,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Men minnena kommer jag alltid att
+Dialogue: 0,0:03:37.04,0:03:38.98,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}ha tack vare det här så
+Dialogue: 0,0:03:39.00,0:03:39.74,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}det har varit bra.
+Dialogue: 0,0:03:41.54,0:03:43.22,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Som någon har känner så gjorde
+Dialogue: 0,0:03:43.24,0:03:46.52,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}jag en fin Kylian Mbappé edit
+Dialogue: 0,0:03:46.54,0:03:50.42,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}video till min TikTok ett par
+Dialogue: 0,0:03:50.44,0:03:51.78,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}dagar sedan där jag fick lite
+Dialogue: 0,0:03:51.80,0:03:54.80,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}öva mina editing skills och tanken
+Dialogue: 0,0:03:54.82,0:03:56.62,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}där är att jag ska försöka
+Dialogue: 0,0:03:56.64,0:03:58.86,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}klippa ihop någon sorts
+Dialogue: 0,0:03:58.88,0:04:00.98,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}sammanfattad video här av hela
+Dialogue: 0,0:04:01.00,0:04:05.80,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}hösten till slut som kommer hit
+Dialogue: 0,0:04:05.82,0:04:08.84,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}sen också när den är färdig.
+Dialogue: 0,0:04:09.94,0:04:12.76,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Så ja där fick jag lite
+Dialogue: 0,0:04:12.78,0:04:15.34,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}övning och förberedelse inför det.
+Dialogue: 0,0:04:16.78,0:04:18.58,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Men det jag vill säga till
+Dialogue: 0,0:04:18.60,0:04:21.06,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}sist om utbyte över lag är
+Dialogue: 0,0:04:21.08,0:04:23.84,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}det att det är en sån
+Dialogue: 0,0:04:23.86,0:04:24.52,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}upplevelse
+Dialogue: 0,0:04:25.70,0:04:30.82,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}som ger sådant perspektiv i första
+Dialogue: 0,0:04:30.84,0:04:34.56,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}hand på världen över lag kan
+Dialogue: 0,0:04:34.58,0:04:35.30,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}man väl säga.
+Dialogue: 0,0:04:39.49,0:04:42.11,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Man har en sån unik möjlighet
+Dialogue: 0,0:04:42.13,0:04:48.49,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}att få när man plötsligt bara
+Dialogue: 0,0:04:48.51,0:04:51.01,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}lever i en helt annan kultur
+Dialogue: 0,0:04:51.03,0:04:52.73,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}i ett annat land ett halvt
+Dialogue: 0,0:04:52.75,0:04:53.00,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}år.
+Dialogue: 0,0:04:53.09,0:04:55.73,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Det är en sån upplevelse som
+Dialogue: 0,0:04:55.75,0:04:58.51,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}lär en helt super mycket olika
+Dialogue: 0,0:04:58.53,0:05:02.55,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}saker om sig själv om världen
+Dialogue: 0,0:05:02.57,0:05:03.71,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}sådant som man kanske inte till
+Dialogue: 0,0:05:03.73,0:05:05.67,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}och med ens skulle veta om
+Dialogue: 0,0:05:05.69,0:05:08.11,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}att man kan lära sig före
+Dialogue: 0,0:05:08.13,0:05:10.35,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}man på riktigt far på det
+Dialogue: 0,0:05:10.37,0:05:11.03,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}här utbyte.
+Dialogue: 0,0:05:12.73,0:05:14.93,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Det är någonting som jag har
+Dialogue: 0,0:05:14.95,0:05:18.17,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}åtminstone aldrig hört någon som
+Dialogue: 0,0:05:18.19,0:05:19.61,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}har farit på utbyte som har
+Dialogue: 0,0:05:19.63,0:05:22.21,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}ångrat att den har gjort det
+Dialogue: 0,0:05:22.23,0:05:24.15,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}och jag har precis samma sak.
+Dialogue: 0,0:05:24.17,0:05:28.33,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}Så stor, stor rekommendation
+Dialogue: 0,0:05:28.35,0:05:31.31,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}att göra det om man har
+Dialogue: 0,0:05:31.33,0:05:32.15,Default,,0,0,0,,{\fscx90\fscy90\t(0,75,\fscx104\fscy104)\t(75,130,\fscx100\fscy100)}den möjligheten.
